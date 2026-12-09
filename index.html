@@ -1,11 +1,14 @@
 <!doctype html>
 <html lang="vi">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Nhà tù Hỏa Lò – Bản mô phỏng học phần Quản trị nội dung số</title>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;700&display=swap"
+    rel="stylesheet">
   <style>
     :root {
       --ink: #292622;
@@ -14,25 +17,80 @@
       --paper: #F6F3EC;
       --alt: #EDE7DA;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font: 16px/1.7 'Be Vietnam Pro', sans-serif;
       background: var(--paper);
       color: var(--ink);
     }
-    h1, h2, h3 { font-family: 'Playfair Display', serif; line-height: 1.28; }
-    h1 { font-size: clamp(32px, 5vw, 56px); margin-bottom: 16px; text-wrap: balance; }
-    h2 { font-size: clamp(24px, 3vw, 36px); margin: 8px 0 16px; }
-    h3 { font-size: 20px; margin: 12px 0 6px; }
-    a { color: inherit; }
-    .wrap { max-width: 1140px; margin: auto; padding: 0 22px; }
-    section { padding: 64px 0; }
-    .alt { background: var(--alt); }
-    .dark { background: var(--ink); color: var(--paper); }
-    .center { text-align: center; }
-    .center .lead { margin-inline: auto; }
-    .center .btns { justify-content: center; }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Playfair Display', serif;
+      line-height: 1.28;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      margin-bottom: 16px;
+      text-wrap: balance;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 36px);
+      margin: 8px 0 16px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 12px 0 6px;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      max-width: 1140px;
+      margin: auto;
+      padding: 0 22px;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .alt {
+      background: var(--alt);
+    }
+
+    .dark {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .center .lead {
+      margin-inline: auto;
+    }
+
+    .center .btns {
+      justify-content: center;
+    }
 
     .sim {
       background: var(--gold);
@@ -41,6 +99,7 @@
       font-size: 13px;
       padding: 7px 14px;
     }
+
     header {
       position: sticky;
       top: 0;
@@ -48,12 +107,14 @@
       background: var(--paper);
       border-bottom: 1px solid var(--sand);
     }
+
     header .wrap {
       display: flex;
       align-items: center;
       gap: 16px;
       min-height: 66px;
     }
+
     .logo {
       font-family: 'Playfair Display', serif;
       font-weight: 700;
@@ -61,9 +122,25 @@
       margin-right: auto;
       font-size: 15px;
     }
-    nav { display: flex; gap: 14px; font-size: 14px; flex-wrap: wrap; }
-    nav a { text-decoration: none; padding-bottom: 2px; }
-    nav a.on { color: var(--gold); border-bottom: 2px solid var(--gold); font-weight: 600; }
+
+    nav {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      padding-bottom: 2px;
+    }
+
+    nav a.on {
+      color: var(--gold);
+      border-bottom: 2px solid var(--gold);
+      font-weight: 600;
+    }
+
     #menu {
       display: none;
       background: none;
@@ -72,6 +149,7 @@
       font: inherit;
       cursor: pointer;
     }
+
     .btn {
       display: inline-block;
       background: var(--gold);
@@ -83,29 +161,52 @@
       font-size: 14px;
       cursor: pointer;
     }
-    .btn.sm { padding: 7px 14px; font-size: 13px; }
-    header .btn.sm { white-space: nowrap; }
-    .ghost { background: transparent; color: inherit; border-color: currentColor; }
-    .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
 
-   .hero {
-  min-height: 75vh;
-  display: flex;
-  align-items: center;
-  color: var(--paper);
-  background:
-    linear-gradient(
-      90deg,
-      #231f1b 0%,
-      #231f1b 42%,
-      rgba(35, 31, 27, 0.72) 56%,
-      rgba(35, 31, 27, 0.12) 100%
-    ),
-    var(--bg) right center / cover no-repeat,
-    #231f1b;
-}
-    .hero .wrap { width: 100%; }
-    .hero p { max-width: 580px; }
+    .btn.sm {
+      padding: 7px 14px;
+      font-size: 13px;
+    }
+
+    header .btn.sm {
+      white-space: nowrap;
+    }
+
+    .ghost {
+      background: transparent;
+      color: inherit;
+      border-color: currentColor;
+    }
+
+    .btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      color: var(--paper);
+      background:
+        linear-gradient(90deg,
+          #231f1b 0%,
+          #231f1b 42%,
+          rgba(35, 31, 27, 0.72) 56%,
+          rgba(35, 31, 27, 0.12) 100%),
+        var(--bg) right center / cover no-repeat,
+        #231f1b;
+    }
+
+    .hero .wrap {
+      width: 100%;
+    }
+
+    .hero p {
+      max-width: 580px;
+    }
+
     .kicker {
       color: var(--gold);
       text-transform: uppercase;
@@ -113,32 +214,79 @@
       font-size: 12px;
       font-weight: 700;
     }
-    .dark .kicker, .hero .kicker { color: var(--sand); }
-    .lead { max-width: 680px; margin-bottom: 20px; }
 
-    .facts { background: var(--sand); }
+    .dark .kicker,
+    .hero .kicker {
+      color: var(--sand);
+    }
+
+    .lead {
+      max-width: 680px;
+      margin-bottom: 20px;
+    }
+
+    .facts {
+      background: var(--sand);
+    }
+
     .facts .wrap {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 18px;
       padding-block: 20px;
     }
-    .facts div { display: flex; flex-direction: column; }
-    .facts strong { font-family: 'Playfair Display', serif; font-size: 20px; }
 
-    .grid { display: grid; gap: 24px; margin-top: 20px; }
-    .g2 { grid-template-columns: repeat(2, 1fr); }
-    .g3 { grid-template-columns: repeat(3, 1fr); }
-    .g4 { grid-template-columns: repeat(4, 1fr); }
+    .facts div {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .facts strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 24px;
+      margin-top: 20px;
+    }
+
+    .g2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .g3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .g4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
     .card {
       border-top: 2px solid var(--gold);
       padding-top: 14px;
       display: flex;
       flex-direction: column;
     }
-    .meta-line { font-size: 13px; color: var(--gold); font-weight: 600; margin-bottom: 6px; }
-    .more { color: var(--gold); font-weight: 600; text-decoration: none; }
-    .dark .more { color: var(--sand); }
+
+    .meta-line {
+      font-size: 13px;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .more {
+      color: var(--gold);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .dark .more {
+      color: var(--sand);
+    }
 
     .split {
       display: grid;
@@ -147,6 +295,7 @@
       align-items: center;
       margin-bottom: 32px;
     }
+
     .ph {
       position: relative;
       aspect-ratio: 4/3;
@@ -159,6 +308,7 @@
       text-align: center;
       padding: 16px;
     }
+
     .ph img {
       position: absolute;
       inset: 0;
@@ -167,6 +317,7 @@
       object-fit: cover;
       z-index: 1;
     }
+
     .ph figcaption {
       position: absolute;
       right: 6px;
@@ -178,7 +329,13 @@
       z-index: 2;
     }
 
-    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 6px; }
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 14px 0 6px;
+    }
+
     .chip {
       background: #fff;
       border: 1px solid var(--sand);
@@ -187,27 +344,58 @@
       font-size: 13px;
       cursor: pointer;
     }
-    .chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
 
-    .scroll { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; margin: 14px 0 18px; background: transparent; }
-    th, td {
+    .chip.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      background: transparent;
+    }
+
+    th,
+    td {
       border-bottom: 1px solid var(--sand);
       padding: 11px 12px;
       text-align: left;
       vertical-align: top;
       font-size: 15px;
     }
+
     blockquote {
       border-left: 3px solid var(--gold);
       padding-left: 16px;
       font-family: 'Playfair Display', serif;
       font-size: 17px;
     }
-    cite { display: block; font: 13px 'Be Vietnam Pro', sans-serif; margin-top: 10px; }
-    .note { font-size: 13px; opacity: .82; margin: 12px 0; }
 
-    .steps { list-style: none; counter-reset: s; margin: 16px 0 22px; }
+    cite {
+      display: block;
+      font: 13px 'Be Vietnam Pro', sans-serif;
+      margin-top: 10px;
+    }
+
+    .note {
+      font-size: 13px;
+      opacity: .82;
+      margin: 12px 0;
+    }
+
+    .steps {
+      list-style: none;
+      counter-reset: s;
+      margin: 16px 0 22px;
+    }
+
     .steps li {
       counter-increment: s;
       display: grid;
@@ -215,6 +403,7 @@
       border-bottom: 1px solid var(--sand);
       padding: 14px 0;
     }
+
     .steps li:before {
       content: "0" counter(s);
       grid-row: span 2;
@@ -222,10 +411,24 @@
       color: var(--gold);
     }
 
-    details { border-bottom: 1px solid var(--sand); padding: 13px 0; }
-    summary { cursor: pointer; font-weight: 600; }
-    ul { padding-left: 20px; }
-    .news { border-bottom: 1px solid var(--sand); padding: 18px 0; }
+    details {
+      border-bottom: 1px solid var(--sand);
+      padding: 13px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .news {
+      border-bottom: 1px solid var(--sand);
+      padding: 18px 0;
+    }
 
     .bar {
       display: grid;
@@ -235,19 +438,44 @@
       font-size: 13px;
       margin-bottom: 26px;
     }
-    .bar li { border-top: 4px solid var(--sand); padding-top: 8px; }
-    .bar li.on { border-color: var(--gold); font-weight: 700; }
 
-    .flow { max-width: 660px; margin: auto; }
-    .flow label { display: block; margin: 14px 0 5px; font-weight: 600; font-size: 14px; }
-    .flow input, .flow select, .flow textarea {
+    .bar li {
+      border-top: 4px solid var(--sand);
+      padding-top: 8px;
+    }
+
+    .bar li.on {
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    .flow {
+      max-width: 660px;
+      margin: auto;
+    }
+
+    .flow label {
+      display: block;
+      margin: 14px 0 5px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .flow input,
+    .flow select,
+    .flow textarea {
       width: 100%;
       padding: 10px;
       border: 1px solid var(--sand);
       font: inherit;
       background: #fff;
     }
-    .flow input[type=checkbox] { width: auto; margin-right: 8px; }
+
+    .flow input[type=checkbox] {
+      width: auto;
+      margin-right: 8px;
+    }
+
     .pick {
       display: block;
       width: 100%;
@@ -259,15 +487,30 @@
       font: inherit;
       cursor: pointer;
     }
-    .pick:hover { border-color: var(--gold); }
-    .err { color: #9b2c1f; font-weight: 600; margin-top: 10px; font-size: 14px; }
-    .total { font: 24px 'Playfair Display', serif; margin-top: 16px; }
+
+    .pick:hover {
+      border-color: var(--gold);
+    }
+
+    .err {
+      color: #9b2c1f;
+      font-weight: 600;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .total {
+      font: 24px 'Playfair Display', serif;
+      margin-top: 16px;
+    }
+
     .ticket-box {
       background: #fff;
       border: 1px solid var(--sand);
       padding: 20px;
       margin: 16px 0;
     }
+
     .qr-mock {
       display: inline-block;
       border: 2px dashed var(--gold);
@@ -284,11 +527,20 @@
       padding: 44px 0;
       font-size: 14px;
     }
-    footer a { text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
+
+    footer a {
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
 
     @media (max-width: 1120px) {
-      #menu { display: block; }
+      #menu {
+        display: block;
+      }
+
       nav {
         display: none;
         position: absolute;
@@ -300,20 +552,41 @@
         padding: 16px 22px;
         border-bottom: 1px solid var(--sand);
       }
-      nav.open { display: flex; }
+
+      nav.open {
+        display: flex;
+      }
     }
+
     @media (max-width: 900px) {
-      .g3, .g4, .facts .wrap { grid-template-columns: repeat(2, 1fr); }
+
+      .g3,
+      .g4,
+      .facts .wrap {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
+
     @media (max-width: 600px) {
-      .g2, .g3, .g4, .split, .bar { grid-template-columns: 1fr; }
-      .logo { font-size: 12px; }
+
+      .g2,
+      .g3,
+      .g4,
+      .split,
+      .bar {
+        grid-template-columns: 1fr;
+      }
+
+      .logo {
+        font-size: 12px;
+      }
     }
   </style>
 </head>
+
 <body>
   <div class="sim">
-    Đây là website demo phục vụ mục đích học tập
+    Bài tập giả định môn quản trị nội dung số - USSH
   </div>
 
   <header>
@@ -329,7 +602,8 @@
         <a href="#tin-tuc">Tin tức</a>
       </nav>
       <a class="btn sm" href="#dang-ky">Đăng ký</a>
-      <button id="menu" aria-label="Mở menu" onclick="document.getElementById('main-nav').classList.toggle('open')">☰</button>
+      <button id="menu" aria-label="Mở menu"
+        onclick="document.getElementById('main-nav').classList.toggle('open')">☰</button>
     </div>
   </header>
 
@@ -337,23 +611,27 @@
     <!-- TRANG CHỦ -->
     <div class="page" id="p-home" hidden>
       <section class="hero" style="--bg:url(images/hero.jpg)">
-  <div class="wrap">
-    <p class="kicker">DI TÍCH LỊCH SỬ NHÀ TÙ HỎA LÒ</p>
-    <h1>Sau những bức tường,<br>một khát vọng tự do</h1>
-    <p>Có những câu chuyện thời gian không thể xóa nhòa, có những lý tưởng song sắt không thể giam cầm. Trở về với những dấu tích tại Hỏa Lò để hiểu thêm về quá khứ và trân trọng giá trị của tự do, hòa bình hôm nay.</p>
-    <div class="btns">
-      <a class="btn" href="#tham-quan">Khám phá hành trình →</a>
-      <a class="btn ghost" href="#gioi-thieu">Tìm hiểu di tích →</a>
-    </div>
-  </div>
-</section>
+        <div class="wrap">
+          <p class="kicker">DI TÍCH LỊCH SỬ NHÀ TÙ HỎA LÒ</p>
+          <h1>Sau những bức tường,<br>một khát vọng tự do</h1>
+          <p>Có những câu chuyện thời gian không thể xóa nhòa, có những lý tưởng song sắt không thể giam cầm. Trở về với
+            những dấu tích tại Hỏa Lò để hiểu thêm về quá khứ và trân trọng giá trị của tự do, hòa bình hôm nay.</p>
+          <div class="btns">
+            <a class="btn" href="#tham-quan">Khám phá hành trình →</a>
+            <a class="btn ghost" href="#gioi-thieu">Tìm hiểu di tích →</a>
+          </div>
+        </div>
+      </section>
 
       <div class="facts">
         <div class="wrap">
           <div><small>Địa chỉ</small><strong>Số 1 phố Hỏa Lò</strong><span>Phường Cửa Nam, Hà Nội</span></div>
-          <div><small>Giờ mở cửa ban ngày</small><strong>08:00 – 17:00</strong><span>Hằng ngày, kể cả lễ, Tết</span></div>
-          <div><small>Vé tham quan ban ngày</small><strong>50.000đ/người</strong><span>Ưu đãi 25.000đ · Có diện miễn phí</span></div>
-          <div><small>Trải nghiệm đêm</small><strong>Đêm Thiêng Liêng</strong><span>399.000đ – 499.000đ* (mô phỏng)</span></div>
+          <div><small>Giờ mở cửa ban ngày</small><strong>08:00 – 17:00</strong><span>Hằng ngày, kể cả lễ, Tết</span>
+          </div>
+          <div><small>Vé tham quan ban ngày</small><strong>50.000đ/người</strong><span>Ưu đãi 25.000đ · Có diện miễn
+              phí</span></div>
+          <div><small>Trải nghiệm đêm</small><strong>Đêm Thiêng Liêng</strong><span>399.000đ – 499.000đ* (mô
+              phỏng)</span></div>
         </div>
       </div>
 
@@ -363,8 +641,11 @@
             <div>
               <p class="kicker">Giới thiệu di tích</p>
               <h2>Nơi lịch sử vẫn còn hiện diện</h2>
-              <p class="lead">Được xây dựng từ năm 1896 trên đất làng Phụ Khánh, Nhà tù Hỏa Lò là chứng tích lịch sử giữa lòng Hà Nội, lưu giữ dấu tích kiến trúc, hiện vật, tư liệu và những câu chuyện về các thế hệ chiến sĩ yêu nước, cách mạng.</p>
-              <p class="note">1896 – Năm khởi công · 1993 – Bảo tồn di tích · 2020 – Đổi mới trải nghiệm Đêm Thiêng Liêng</p>
+              <p class="lead">Được xây dựng từ năm 1896 trên đất làng Phụ Khánh, Nhà tù Hỏa Lò là chứng tích lịch sử
+                giữa lòng Hà Nội, lưu giữ dấu tích kiến trúc, hiện vật, tư liệu và những câu chuyện về các thế hệ chiến
+                sĩ yêu nước, cách mạng.</p>
+              <p class="note">1896 – Năm khởi công · 1993 – Bảo tồn di tích · 2020 – Đổi mới trải nghiệm Đêm Thiêng
+                Liêng</p>
               <a class="more" href="#gioi-thieu">Tìm hiểu về Hỏa Lò →</a>
             </div>
             <figure class="ph">
@@ -395,7 +676,8 @@
               </figure>
               <div class="meta-line">BAN NGÀY · 50.000đ/người · 60–90 phút gợi ý</div>
               <h3>Tham quan Di tích Nhà tù Hỏa Lò</h3>
-              <p>Khám phá không gian di tích, hệ thống trưng bày thường xuyên, hiện vật và câu chuyện lịch sử theo nhịp độ cá nhân (hỗ trợ Audio Guide bổ sung).</p>
+              <p>Khám phá không gian di tích, hệ thống trưng bày thường xuyên, hiện vật và câu chuyện lịch sử theo nhịp
+                độ cá nhân (hỗ trợ Audio Guide bổ sung).</p>
               <div class="btns">
                 <a class="btn sm" href="#dang-ky">Đặt tour</a>
                 <a class="more" href="#ban-ngay">Xem chi tiết →</a>
@@ -404,13 +686,32 @@
 
             <article class="card" data-cat="night">
               <figure class="ph">
-                <img src="images/tour-dem-2.jpg" alt="Đêm thiêng liêng 2 – Sống như những đóa hoa" onerror="this.remove()">
+                <img src="images/tour-dem-1.jpg" alt="Đêm thiêng liêng 1 – Sáng ngời tinh thần Việt"
+                  onerror="this.remove()">
+                <span>Sáng ngời tinh thần Việt</span>
+                <figcaption>Đêm Thiêng Liêng 1</figcaption>
+              </figure>
+              <div class="meta-line">BAN ĐÊM · 399.000đ/người* · ~90-120 phút tham khảo</div>
+              <h3>Đêm thiêng liêng 1 – Sáng ngời tinh thần Việt</h3>
+              <p>Tái hiện cuộc sống khắc nghiệt cùng tinh thần đấu tranh kiên cường, bất khuất của các chiến sĩ cách
+                mạng bị giam giữ qua lời thuyết minh, âm thanh, ánh sáng và hoạt cảnh.</p>
+              <div class="btns">
+                <a class="btn sm" href="#dang-ky">Xem lịch tour</a>
+                <a class="more" href="#tour-dem">Xem chi tiết →</a>
+              </div>
+            </article>
+
+            <article class="card" data-cat="night">
+              <figure class="ph">
+                <img src="images/tour-dem-2.jpg" alt="Đêm thiêng liêng 2 – Sống như những đóa hoa"
+                  onerror="this.remove()">
                 <span>Sống như những đóa hoa</span>
                 <figcaption>Đêm Thiêng Liêng 2</figcaption>
               </figure>
               <div class="meta-line">BAN ĐÊM · 399.000đ/người* · ~120 phút tham khảo</div>
               <h3>Đêm thiêng liêng 2 – Sống như những đóa hoa</h3>
-              <p>Lắng nghe câu chuyện về tình yêu, nghị lực và sự hy sinh của các nữ chiến sĩ cách mạng qua thuyết minh, âm thanh, ánh sáng và hoạt cảnh.</p>
+              <p>Lắng nghe câu chuyện về tình yêu, nghị lực và sự hy sinh của các nữ chiến sĩ cách mạng qua thuyết minh,
+                âm thanh, ánh sáng và hoạt cảnh.</p>
               <div class="btns">
                 <a class="btn sm" href="#dang-ky">Xem lịch tour</a>
                 <a class="more" href="#tour-dem">Xem chi tiết →</a>
@@ -425,14 +726,16 @@
               </figure>
               <div class="meta-line">BAN ĐÊM · 499.000đ/người* · 120 phút</div>
               <h3>Đêm thiêng liêng 3 – Lửa thanh xuân</h3>
-              <p>Trở về những năm tháng tuổi trẻ đầy lý tưởng và lòng quả cảm của các chiến sĩ cách mạng qua không gian đêm và hoạt cảnh tái hiện.</p>
+              <p>Trở về những năm tháng tuổi trẻ đầy lý tưởng và lòng quả cảm của các chiến sĩ cách mạng qua không gian
+                đêm và hoạt cảnh tái hiện.</p>
               <div class="btns">
                 <a class="btn sm" href="#dang-ky">Xem lịch tour</a>
                 <a class="more" href="#tour-dem">Xem chi tiết →</a>
               </div>
             </article>
           </div>
-          <p class="note">* Mức giá tour đêm là số liệu tham khảo mô phỏng phục vụ bài tập; chưa xác nhận lịch mở bán và quyền lợi từng suất.</p>
+          <p class="note">* Mức giá tour đêm là số liệu tham khảo mô phỏng phục vụ bài tập; chưa xác nhận lịch mở bán và
+            quyền lợi từng suất.</p>
         </div>
       </section>
 
@@ -472,7 +775,8 @@
                 <figcaption>Khai mạc 18/11/2026</figcaption>
               </figure>
               <h3>Trưng bày chuyên đề “Giữ trọn lòng son”</h3>
-              <p>Khai mạc 18/11/2026 tại tầng 2, khu nhà B – kể sáu câu chuyện tình yêu, tình thân và lý tưởng cách mạng cùng không gian tương tác.</p>
+              <p>Khai mạc 18/11/2026 tại tầng 2, khu nhà B – kể sáu câu chuyện tình yêu, tình thân và lý tưởng cách mạng
+                cùng không gian tương tác.</p>
               <a class="more" href="#trung-bay">Khám phá trưng bày →</a>
             </article>
             <article class="card">
@@ -482,7 +786,8 @@
                 <figcaption>Tư liệu lịch sử</figcaption>
               </figure>
               <h3>Cây bàng tình nghĩa &amp; Tư liệu di tích</h3>
-              <p>Tìm hiểu nhân vật lịch sử Nguyễn Thị Quang Thái, câu chuyện cây bàng trong sân trại giam và chiếc tẩu phục chế từ cành bàng.</p>
+              <p>Tìm hiểu nhân vật lịch sử Nguyễn Thị Quang Thái, câu chuyện cây bàng trong sân trại giam và chiếc tẩu
+                phục chế từ cành bàng.</p>
               <a class="more" href="#tu-lieu">Khám phá kho tư liệu →</a>
             </article>
           </div>
@@ -494,10 +799,26 @@
           <p class="kicker">Quy trình đăng ký trực tuyến (mô phỏng)</p>
           <h2>Bắt đầu hành trình chỉ với 4 bước</h2>
           <div class="grid g4">
-            <article class="card"><div class="meta-line">BƯỚC 01</div><h3>Chọn tour</h3><p>Lựa chọn tham quan ban ngày hoặc tour đêm phù hợp.</p></article>
-            <article class="card"><div class="meta-line">BƯỚC 02</div><h3>Chọn lịch</h3><p>Chọn ngày, khung giờ, loại vé và số lượng khách.</p></article>
-            <article class="card"><div class="meta-line">BƯỚC 03</div><h3>Thông tin &amp; thanh toán</h3><p>Điền thông tin liên hệ, đồng ý điều khoản và hoàn tất bước mô phỏng.</p></article>
-            <article class="card"><div class="meta-line">BƯỚC 04</div><h3>Nhận vé</h3><p>Xem mã đặt tour mô phỏng và vé điện tử trên màn hình.</p></article>
+            <article class="card">
+              <div class="meta-line">BƯỚC 01</div>
+              <h3>Chọn tour</h3>
+              <p>Lựa chọn tham quan ban ngày hoặc tour đêm phù hợp.</p>
+            </article>
+            <article class="card">
+              <div class="meta-line">BƯỚC 02</div>
+              <h3>Chọn lịch</h3>
+              <p>Chọn ngày, khung giờ, loại vé và số lượng khách.</p>
+            </article>
+            <article class="card">
+              <div class="meta-line">BƯỚC 03</div>
+              <h3>Thông tin &amp; thanh toán</h3>
+              <p>Điền thông tin liên hệ, đồng ý điều khoản và hoàn tất bước mô phỏng.</p>
+            </article>
+            <article class="card">
+              <div class="meta-line">BƯỚC 04</div>
+              <h3>Nhận vé</h3>
+              <p>Xem mã đặt tour mô phỏng và vé điện tử trên màn hình.</p>
+            </article>
           </div>
           <div class="btns">
             <a class="btn" href="#dang-ky">Đặt tour ngay</a>
@@ -511,11 +832,15 @@
           <p class="kicker">Phản hồi minh họa / dữ liệu giả lập</p>
           <h2>Hỏa Lò trong cảm nhận của mỗi người</h2>
           <div class="grid g3">
-            <blockquote>“Những hiện vật và câu chuyện tại đây giúp tôi hiểu hơn về lịch sử mà trước đây chỉ được biết qua sách vở.”<cite>Nguyễn Minh Anh · Tham quan ban ngày (minh họa)</cite></blockquote>
-            <blockquote>“Những câu chuyện về các nữ chiến sĩ thực sự khiến tôi xúc động. Một hành trình được kể bằng nhiều cảm xúc và sự trân trọng.”<cite>Trần Thu Hà · Sống như những đóa hoa (minh họa)</cite></blockquote>
-            <blockquote>“Cách tái hiện lịch sử rất gần gũi với người trẻ. Sau chuyến đi, tôi có nhiều suy nghĩ hơn về ý nghĩa của tuổi trẻ và hòa bình.”<cite>Phạm Đức Khánh · Lửa thanh xuân (minh họa)</cite></blockquote>
+            <blockquote>“Những hiện vật và câu chuyện tại đây giúp tôi hiểu hơn về lịch sử mà trước đây chỉ được biết
+              qua sách vở.”<cite>Nguyễn Minh Anh · Tham quan ban ngày (minh họa)</cite></blockquote>
+            <blockquote>“Những câu chuyện về các nữ chiến sĩ thực sự khiến tôi xúc động. Một hành trình được kể bằng
+              nhiều cảm xúc và sự trân trọng.”<cite>Trần Thu Hà · Sống như những đóa hoa (minh họa)</cite></blockquote>
+            <blockquote>“Cách tái hiện lịch sử rất gần gũi với người trẻ. Sau chuyến đi, tôi có nhiều suy nghĩ hơn về ý
+              nghĩa của tuổi trẻ và hòa bình.”<cite>Phạm Đức Khánh · Lửa thanh xuân (minh họa)</cite></blockquote>
           </div>
-          <p class="note">Tất cả tên và đánh giá trên là dữ liệu giả lập phục vụ thiết kế bài tập, không phải phản hồi xác thực.</p>
+          <p class="note">Tất cả tên và đánh giá trên là dữ liệu giả lập phục vụ thiết kế bài tập, không phải phản hồi
+            xác thực.</p>
         </div>
       </section>
     </div>
@@ -526,25 +851,48 @@
         <div class="wrap">
           <p class="kicker">Giới thiệu</p>
           <h1>Di tích lịch sử Nhà tù Hỏa Lò – Nơi lưu giữ ký ức lịch sử</h1>
-          <p class="lead">Qua dấu tích thời gian, lắng nghe những câu chuyện lịch sử tại số 1 phố Hỏa Lò, phường Cửa Nam, thành phố Hà Nội.</p>
+          <p class="lead">Qua dấu tích thời gian, lắng nghe những câu chuyện lịch sử tại số 1 phố Hỏa Lò, phường Cửa
+            Nam, thành phố Hà Nội.</p>
         </div>
       </section>
       <section>
         <div class="wrap">
           <h2>Lịch sử hình thành và những dấu mốc</h2>
-          <p class="lead">Năm 1896, thực dân Pháp xây dựng Nhà tù Hỏa Lò (Maison Centrale) trên khu đất thuộc làng Phụ Khánh. Trải qua thời kỳ đấu tranh cách mạng, tiếp quản năm 1954, giai đoạn 1964–1973 và bảo tồn từ năm 1993, di tích ngày nay là địa chỉ giáo dục truyền thống và trải nghiệm lịch sử.</p>
+          <p class="lead">Năm 1896, thực dân Pháp xây dựng Nhà tù Hỏa Lò (Maison Centrale) trên khu đất thuộc làng Phụ
+            Khánh. Trải qua thời kỳ đấu tranh cách mạng, tiếp quản năm 1954, giai đoạn 1964–1973 và bảo tồn từ năm 1993,
+            di tích ngày nay là địa chỉ giáo dục truyền thống và trải nghiệm lịch sử.</p>
           <div class="scroll">
             <table>
-              <tr><th>1896</th><td>Khởi đầu xây dựng nhà tù trên đất làng Phụ Khánh.</td></tr>
-              <tr><th>1896 – 1954</th><td>Giam giữ nhiều thế hệ chiến sĩ yêu nước và cách mạng Việt Nam.</td></tr>
-              <tr><th>1954</th><td>Chính phủ Việt Nam tiếp quản.</td></tr>
-              <tr><th>1964 – 1973</th><td>Một phần nhà tù được sử dụng để giam giữ tù binh phi công Mỹ.</td></tr>
-              <tr><th>1993</th><td>Một phần kiến trúc được giữ lại và tôn tạo phục vụ công tác bảo tồn.</td></tr>
-              <tr><th>2020 – Nay</th><td>Phát triển trải nghiệm Đêm Thiêng Liêng, trưng bày và giáo dục di sản.</td></tr>
+              <tr>
+                <th>1896</th>
+                <td>Khởi đầu xây dựng nhà tù trên đất làng Phụ Khánh.</td>
+              </tr>
+              <tr>
+                <th>1896 – 1954</th>
+                <td>Giam giữ nhiều thế hệ chiến sĩ yêu nước và cách mạng Việt Nam.</td>
+              </tr>
+              <tr>
+                <th>1954</th>
+                <td>Chính phủ Việt Nam tiếp quản.</td>
+              </tr>
+              <tr>
+                <th>1964 – 1973</th>
+                <td>Một phần nhà tù được sử dụng để giam giữ tù binh phi công Mỹ.</td>
+              </tr>
+              <tr>
+                <th>1993</th>
+                <td>Một phần kiến trúc được giữ lại và tôn tạo phục vụ công tác bảo tồn.</td>
+              </tr>
+              <tr>
+                <th>2020 – Nay</th>
+                <td>Phát triển trải nghiệm Đêm Thiêng Liêng, trưng bày và giáo dục di sản.</td>
+              </tr>
             </table>
           </div>
           <h2>Giá trị lịch sử, văn hóa, giáo dục &amp; Ban Quản lý</h2>
-          <p class="lead">Ban Quản lý Di tích Nhà tù Hỏa Lò thực hiện công tác bảo tồn, nghiên cứu, trưng bày và giáo dục lịch sử. Website này là bản mô phỏng học phần Quản trị nội dung số, không phải website đặt tour chính thức của di tích.</p>
+          <p class="lead">Ban Quản lý Di tích Nhà tù Hỏa Lò thực hiện công tác bảo tồn, nghiên cứu, trưng bày và giáo
+            dục lịch sử. Website này là bản mô phỏng học phần Quản trị nội dung số, không phải website đặt tour chính
+            thức của di tích.</p>
           <div class="btns">
             <a class="btn" href="#tham-quan">Khám phá các chương trình tham quan</a>
             <a class="btn ghost" href="#trung-bay">Tìm hiểu trưng bày</a>
@@ -559,7 +907,8 @@
         <div class="wrap">
           <p class="kicker">Tham quan – Trải nghiệm</p>
           <h1>Các chương trình tham quan tại Di tích Nhà tù Hỏa Lò</h1>
-          <p class="lead">So sánh hình thức tham quan ban ngày tự do khám phá và các chương trình tour đêm trải nghiệm theo chủ đề.</p>
+          <p class="lead">So sánh hình thức tham quan ban ngày tự do khám phá và các chương trình tour đêm trải nghiệm
+            theo chủ đề.</p>
         </div>
       </section>
       <section>
@@ -581,22 +930,30 @@
                 <td><a class="more" href="#ban-ngay">Chi tiết</a> · <a class="more" href="#dang-ky">Đăng ký</a></td>
               </tr>
               <tr>
+                <td><strong>Đêm thiêng liêng 1 – Sáng ngời tinh thần Việt</strong></td>
+                <td>Ban đêm</td>
+                <td>~90-120 phút (tham khảo)</td>
+                <td>399.000đ/người* (mô phỏng)</td>
+                <td><a class="more" href="#tour-dem">Chi tiết</a> · <a class="more" href="#dang-ky">Đăng ký</a></td>
+              </tr>
+              <tr>
                 <td><strong>Đêm thiêng liêng 2 – Sống như những đóa hoa</strong></td>
                 <td>Ban đêm</td>
-                <td>~120 phút tham khảo</td>
+                <td>~120 phút (tham khảo)</td>
                 <td>399.000đ/người* (mô phỏng)</td>
                 <td><a class="more" href="#tour-dem">Chi tiết</a> · <a class="more" href="#dang-ky">Đăng ký</a></td>
               </tr>
               <tr>
                 <td><strong>Đêm thiêng liêng 3 – Lửa thanh xuân</strong></td>
                 <td>Ban đêm</td>
-                <td>120 phút</td>
+                <td>~120 phút (tham khảo)</td>
                 <td>499.000đ/người* (mô phỏng)</td>
                 <td><a class="more" href="#tour-dem">Chi tiết</a> · <a class="more" href="#dang-ky">Đăng ký</a></td>
               </tr>
             </table>
           </div>
-          <p class="note">Audio Guide là dịch vụ thuyết minh tự động bổ sung (không mặc định gồm trong vé ban ngày). Giá tour đêm gắn * là mức tham khảo mô phỏng.</p>
+          <p class="note">Audio Guide là dịch vụ thuyết minh tự động bổ sung (không mặc định gồm trong vé ban ngày). Giá
+            tour đêm gắn * là mức tham khảo mô phỏng.</p>
         </div>
       </section>
     </div>
@@ -607,14 +964,16 @@
         <div class="wrap">
           <p class="kicker">Tour 01 · Ban ngày</p>
           <h1>Tham quan Di tích Nhà tù Hỏa Lò</h1>
-          <p class="lead">Trở về quá khứ – Hiểu thêm lịch sử – Trân trọng hiện tại. Khám phá không gian di tích, hiện vật và tư liệu theo nhịp độ của riêng bạn.</p>
+          <p class="lead">Trở về quá khứ – Hiểu thêm lịch sử – Trân trọng hiện tại. Khám phá không gian di tích, hiện
+            vật và tư liệu theo nhịp độ của riêng bạn.</p>
         </div>
       </section>
       <div class="facts">
         <div class="wrap">
           <div><small>Giờ mở cửa</small><strong>08:00 – 17:00</strong><span>Hằng ngày, kể cả lễ, Tết</span></div>
           <div><small>Thời lượng</small><strong>60–90 phút</strong><span>Gợi ý biên tập</span></div>
-          <div><small>Giá vé tiêu chuẩn</small><strong>50.000đ/người</strong><span>Ưu đãi 25.000đ · Miễn phí theo diện</span></div>
+          <div><small>Giá vé tiêu chuẩn</small><strong>50.000đ/người</strong><span>Ưu đãi 25.000đ · Miễn phí theo
+              diện</span></div>
           <div><small>Địa điểm</small><strong>Số 1 phố Hỏa Lò</strong><span>Phường Cửa Nam, Hà Nội</span></div>
         </div>
       </div>
@@ -622,15 +981,22 @@
         <div class="wrap">
           <h2>Hành trình trải nghiệm gợi ý</h2>
           <ol class="steps">
-            <li><strong>Khởi đầu hành trình</strong><span>Tìm hiểu lịch sử hình thành và kiến trúc Nhà tù Hỏa Lò.</span></li>
-            <li><strong>Những dấu tích lịch sử</strong><span>Khám phá khu giam giữ, hiện vật và đời sống tù nhân.</span></li>
-            <li><strong>Ý chí và khát vọng tự do</strong><span>Tìm hiểu những câu chuyện đấu tranh vượt nghịch cảnh.</span></li>
+            <li><strong>Khởi đầu hành trình</strong><span>Tìm hiểu lịch sử hình thành và kiến trúc Nhà tù Hỏa Lò.</span>
+            </li>
+            <li><strong>Những dấu tích lịch sử</strong><span>Khám phá khu giam giữ, hiện vật và đời sống tù nhân.</span>
+            </li>
+            <li><strong>Ý chí và khát vọng tự do</strong><span>Tìm hiểu những câu chuyện đấu tranh vượt nghịch
+                cảnh.</span></li>
             <li><strong>Lắng đọng và tri ân</strong><span>Ghé khu tưởng niệm và suy ngẫm về giá trị lịch sử.</span></li>
           </ol>
           <h2>Đối tượng, dịch vụ &amp; lưu ý</h2>
-          <p class="lead"><strong>Phù hợp:</strong> Du khách trong nước và quốc tế, học sinh – sinh viên, gia đình, nhóm bạn và người yêu lịch sử.<br>
-          <strong>Dịch vụ:</strong> Vé gồm quyền tham quan các khu vực mở cửa. Audio Guide, thuyết minh theo đoàn và lưu niệm là dịch vụ bổ sung.<br>
-          <strong>Lưu ý:</strong> Trang phục lịch sự; giữ trật tự, không chạm hiện vật; chuẩn bị giấy tờ khi hưởng ưu đãi hoặc miễn phí.</p>
+          <p class="lead"><strong>Phù hợp:</strong> Du khách trong nước và quốc tế, học sinh – sinh viên, gia đình, nhóm
+            bạn và người yêu lịch sử.<br>
+            <strong>Dịch vụ:</strong> Vé gồm quyền tham quan các khu vực mở cửa. Audio Guide, thuyết minh theo đoàn và
+            lưu niệm là dịch vụ bổ sung.<br>
+            <strong>Lưu ý:</strong> Trang phục lịch sự; giữ trật tự, không chạm hiện vật; chuẩn bị giấy tờ khi hưởng ưu
+            đãi hoặc miễn phí.
+          </p>
           <div class="btns">
             <a class="btn" href="#dang-ky">Đặt vé tham quan (mô phỏng)</a>
             <a class="btn ghost" href="#huong-dan">Xem bảng giá &amp; đối tượng</a>
@@ -645,26 +1011,38 @@
         <div class="wrap">
           <p class="kicker">Trải nghiệm lịch sử về đêm</p>
           <h1>Đêm Thiêng Liêng (2 &amp; 3)</h1>
-          <p class="lead">Tiếp cận lịch sử qua không gian di tích về đêm, lời thuyết minh, âm thanh, ánh sáng và các hoạt cảnh tái hiện.</p>
+          <p class="lead">Tiếp cận lịch sử qua không gian di tích về đêm, lời thuyết minh, âm thanh, ánh sáng và các
+            hoạt cảnh tái hiện.</p>
         </div>
       </section>
       <section>
         <div class="wrap">
-          <div class="grid g2">
+          <div class="grid g3">
+            <article class="card">
+              <div class="meta-line">399.000đ/người* · ~90-120 phút tham khảo</div>
+              <h3>Đêm thiêng liêng 1 – Sáng ngời tinh thần Việt</h3>
+              <p>Tái hiện cuộc sống khắc nghiệt cùng tinh thần đấu tranh kiên cường, bất khuất của các chiến sĩ cách
+                mạng bị giam giữ qua lời thuyết minh, âm thanh, ánh sáng và hoạt cảnh.</p>
+            </article>
             <article class="card">
               <div class="meta-line">399.000đ/người* · ~120 phút tham khảo</div>
               <h3>Đêm thiêng liêng 2 – Sống như những đóa hoa</h3>
-              <p>Tái hiện câu chuyện về tình yêu, niềm tin và nghị lực của các nữ chiến sĩ cách mạng trong lao tù qua lời kể, âm thanh, ánh sáng và hoạt cảnh nghệ thuật; khép lại bằng phút tri ân, tưởng niệm.</p>
+              <p>Tái hiện câu chuyện về tình yêu, niềm tin và nghị lực của các nữ chiến sĩ cách mạng trong lao tù qua
+                lời kể, âm thanh, ánh sáng và hoạt cảnh nghệ thuật; khép lại bằng phút tri ân, tưởng niệm.</p>
             </article>
             <article class="card">
               <div class="meta-line">499.000đ/người* · 120 phút</div>
               <h3>Đêm thiêng liêng 3 – Lửa thanh xuân</h3>
-              <p>Tái hiện tuổi trẻ, lý tưởng, tinh thần học tập – đấu tranh và khát vọng tự do của những chiến sĩ cách mạng trẻ tuổi qua không gian đêm và hoạt cảnh.</p>
+              <p>Tái hiện tuổi trẻ, lý tưởng, tinh thần học tập – đấu tranh và khát vọng tự do của những chiến sĩ cách
+                mạng trẻ tuổi qua không gian đêm và hoạt cảnh.</p>
             </article>
           </div>
           <h2>Lưu ý quan trọng trước khi tham gia</h2>
-          <p class="lead">Chương trình có không gian ánh sáng hạn chế, âm thanh và nội dung liên quan đến lịch sử tù đày; cân nhắc với trẻ em và người nhạy cảm. Đến đúng giờ, ăn mặc lịch sự, giữ sự trang nghiêm và tuân thủ hướng dẫn chụp ảnh/ghi hình.</p>
-          <p class="note">Giá, khung giờ và quyền lợi đi kèm là dữ liệu tham khảo/mô phỏng phục vụ bài tập; cần đối chiếu lịch mở bán thực tế.</p>
+          <p class="lead">Chương trình có không gian ánh sáng hạn chế, âm thanh và nội dung liên quan đến lịch sử tù
+            đày; cân nhắc với trẻ em và người nhạy cảm. Đến đúng giờ, ăn mặc lịch sự, giữ sự trang nghiêm và tuân thủ
+            hướng dẫn chụp ảnh/ghi hình.</p>
+          <p class="note">Giá, khung giờ và quyền lợi đi kèm là dữ liệu tham khảo/mô phỏng phục vụ bài tập; cần đối
+            chiếu lịch mở bán thực tế.</p>
           <div class="btns">
             <a class="btn" href="#dang-ky">Xem lịch và đăng ký (mô phỏng)</a>
           </div>
@@ -678,34 +1056,55 @@
         <div class="wrap">
           <p class="kicker">Trưng bày</p>
           <h1>Trưng bày thường xuyên &amp; Trưng bày chuyên đề</h1>
-          <p class="lead">Khám phá 5 chủ đề trưng bày thường xuyên trên diện tích hơn 2.000 m² cùng các trưng bày chuyên đề theo thời điểm.</p>
+          <p class="lead">Khám phá 5 chủ đề trưng bày thường xuyên trên diện tích hơn 2.000 m² cùng các trưng bày chuyên
+            đề theo thời điểm.</p>
         </div>
       </section>
       <section>
         <div class="wrap">
           <h2>Trưng bày thường xuyên (5 chủ đề)</h2>
-          <details><summary>01. Quá trình hình thành và xây dựng Nhà tù Hỏa Lò</summary><p>Bối cảnh cuối thế kỷ XIX, kiến trúc Maison Centrale, cửa sắt, tường bao, vọng gác và tư liệu thời thuộc địa.</p></details>
-          <details><summary>02. Chế độ giam giữ tù nhân chính trị</summary><p>Trại giam tập thể, khu biệt giam, hiện vật và mô hình tái hiện điều kiện sinh hoạt và tinh thần tương trợ.</p></details>
-          <details><summary>03. Trường học yêu nước – cách mạng</summary><p>Hoạt động học tập, trao đổi kiến thức và rèn luyện bản lĩnh chính trị của chiến sĩ trong tù.</p></details>
-          <details><summary>04. Cống hiến – Tri ân</summary><p>Không gian tưởng niệm và tư liệu tri ân các chiến sĩ yêu nước, cách mạng đã hy sinh.</p></details>
-          <details><summary>05. Cuộc sống của tù binh phi công Mỹ</summary><p>Hình ảnh, tư liệu và hiện vật giai đoạn 1964–1973 và quá trình trao trả tù binh năm 1973.</p></details>
+          <details>
+            <summary>01. Quá trình hình thành và xây dựng Nhà tù Hỏa Lò</summary>
+            <p>Bối cảnh cuối thế kỷ XIX, kiến trúc Maison Centrale, cửa sắt, tường bao, vọng gác và tư liệu thời thuộc
+              địa.</p>
+          </details>
+          <details>
+            <summary>02. Chế độ giam giữ tù nhân chính trị</summary>
+            <p>Trại giam tập thể, khu biệt giam, hiện vật và mô hình tái hiện điều kiện sinh hoạt và tinh thần tương
+              trợ.</p>
+          </details>
+          <details>
+            <summary>03. Trường học yêu nước – cách mạng</summary>
+            <p>Hoạt động học tập, trao đổi kiến thức và rèn luyện bản lĩnh chính trị của chiến sĩ trong tù.</p>
+          </details>
+          <details>
+            <summary>04. Cống hiến – Tri ân</summary>
+            <p>Không gian tưởng niệm và tư liệu tri ân các chiến sĩ yêu nước, cách mạng đã hy sinh.</p>
+          </details>
+          <details>
+            <summary>05. Cuộc sống của tù binh phi công Mỹ</summary>
+            <p>Hình ảnh, tư liệu và hiện vật giai đoạn 1964–1973 và quá trình trao trả tù binh năm 1973.</p>
+          </details>
 
           <h2 style="margin-top:32px">Trưng bày chuyên đề</h2>
           <div class="grid g2">
             <article class="card">
               <div class="meta-line">Khai mạc 18/11/2026 · Tầng 2, khu nhà B</div>
               <h3>Giữ trọn lòng son</h3>
-              <p>Sáu câu chuyện tình yêu, tình thân và lý tưởng cách mạng kèm không gian Thư viện thư tình, tương tác NFC và Cây thư tình.</p>
+              <p>Sáu câu chuyện tình yêu, tình thân và lý tưởng cách mạng kèm không gian Thư viện thư tình, tương tác
+                NFC và Cây thư tình.</p>
             </article>
             <article class="card">
               <div class="meta-line">12/08/2026 – 30/12/2026 · Di tích Nhà tù Hỏa Lò</div>
               <h3>Tâm son, chí thép</h3>
-              <p>Câu chuyện về các cán bộ, chiến sĩ Công an nhân dân từng bị giam giữ trong nhà tù thực dân, đế quốc.</p>
+              <p>Câu chuyện về các cán bộ, chiến sĩ Công an nhân dân từng bị giam giữ trong nhà tù thực dân, đế quốc.
+              </p>
             </article>
             <article class="card">
               <div class="meta-line">Khai mạc 29/07/2026 · Trưng bày lưu động tại Bảo tàng Đắk Lắk</div>
               <h3>Khát vọng tự do</h3>
-              <p>Trưng bày phối hợp giữa Ban Quản lý Nhà tù Hỏa Lò và Bảo tàng Đắk Lắk; không mặc định đang diễn ra tại Hà Nội.</p>
+              <p>Trưng bày phối hợp giữa Ban Quản lý Nhà tù Hỏa Lò và Bảo tàng Đắk Lắk; không mặc định đang diễn ra tại
+                Hà Nội.</p>
             </article>
             <article class="card">
               <div class="meta-line">Năm 2024 · Tư liệu đã tổ chức</div>
@@ -728,26 +1127,67 @@
       </section>
       <section>
         <div class="wrap">
-          <div class="split">
-            <div>
-              <p class="kicker">Nhân vật lịch sử</p>
-              <h3>Nguyễn Thị Quang Thái (1915 – 1944)</h3>
-              <p>Nữ chiến sĩ cách mạng Việt Nam, em gái Nguyễn Thị Minh Khai, sớm tham gia phong trào yêu nước, từng bị giam giữ và luôn quan tâm, động viên những người cùng cảnh ngộ; hy sinh năm 1944.</p>
-            </div>
-            <div>
-              <p class="kicker">Câu chuyện lịch sử</p>
-              <h3>Cây bàng tình nghĩa</h3>
-              <p>Theo lời kể cựu tù chính trị do Ban Quản lý lưu lại, những cây bàng đầu tiên được trồng trong sân trại giam từ trước năm 1930, mang lại bóng mát, vật liệu và ký ức về sự sẻ chia, nghị lực sống.</p>
-            </div>
-          </div>
-          <div class="card">
-            <p class="kicker">Hiện vật lịch sử · Hiện vật phục chế</p>
-            <h3>Chiếc tẩu từ cành bàng</h3>
-            <p>Sản phẩm phục chế dựa trên ký ức cựu tù chính trị, thân làm từ cành bàng kết hợp chi tiết bằng đá, gợi mở sự khéo léo và khả năng thích nghi trong hoàn cảnh thiếu thốn (không gọi là hiện vật gốc).</p>
+          <p class="kicker">Ký ức sau những bức tường</p>
+          <h2>Có những câu chuyện bắt đầu từ một hiện vật</h2>
+          <div class="grid g3">
+            <!-- Thẻ 1: Cây bàng tình nghĩa -->
+            <article class="story-card">
+              <figure class="ph">
+                <img src="images/cay-bang.jpg" alt="Cây bàng tình nghĩa tại Nhà tù Hỏa Lò" onerror="this.remove()">
+                <span>Ảnh: Cây bàng tình nghĩa</span>
+              </figure>
+              <div class="story-body">
+                <h3>Cây bàng tình nghĩa</h3>
+                <p>Chứng nhân của những năm tháng lao tù.</p>
+                <button class="story-btn" type="button" data-story="cay-bang">Đọc câu chuyện →</button>
+              </div>
+            </article>
+
+            <!-- Thẻ 2: Chiếc tẩu từ cành bàng -->
+            <article class="story-card">
+              <figure class="ph">
+                <img src="images/chiec-tau.jpg" alt="Chiếc tẩu từ cành bàng" onerror="this.remove()">
+                <span>Ảnh: Chiếc tẩu từ cành bàng</span>
+              </figure>
+              <div class="story-body">
+                <h3>Chiếc tẩu từ cành bàng</h3>
+                <p>Hiện vật phục chế gợi mở đời sống trong lao tù.</p>
+                <button class="story-btn" type="button" data-story="chiec-tau">Khám phá hiện vật →</button>
+              </div>
+            </article>
+
+            <!-- Thẻ 3: Nguyễn Thị Quang Thái -->
+            <article class="story-card">
+              <figure class="ph">
+                <img src="images/quang-thai.jpg" alt="Nhân vật lịch sử Nguyễn Thị Quang Thái" onerror="this.remove()">
+                <span>Ảnh: Nguyễn Thị Quang Thái</span>
+              </figure>
+              <div class="story-body">
+                <h3>Nguyễn Thị Quang Thái</h3>
+                <p>Tìm hiểu cuộc đời người nữ chiến sĩ kiên trung.</p>
+                <button class="story-btn" type="button" data-story="quang-thai">Tìm hiểu nhân vật →</button>
+              </div>
+            </article>
           </div>
         </div>
       </section>
+
+      <!-- Hộp thoại đọc chi tiết khi bấm vào từng thẻ -->
+      <dialog class="story-modal" id="story-modal">
+        <div class="modal-inner">
+          <div class="modal-head">
+            <div>
+              <p class="kicker" id="modal-kicker"></p>
+              <h2 id="modal-title" style="margin-bottom:0"></h2>
+            </div>
+            <button class="modal-close" type="button" id="modal-close">Đóng ✕</button>
+          </div>
+          <img class="modal-img" id="modal-img" src="" alt="" onerror="this.style.display='none'">
+          <div class="modal-text" id="modal-body"></div>
+        </div>
+      </dialog>
     </div>
+
 
     <!-- HƯỚNG DẪN THAM QUAN -->
     <div class="page" id="p-huong-dan" hidden>
@@ -755,7 +1195,8 @@
         <div class="wrap">
           <p class="kicker">Hướng dẫn tham quan</p>
           <h1>Chuẩn bị cho hành trình của bạn</h1>
-          <p class="lead">Số 1 phố Hỏa Lò, phường Cửa Nam, Hà Nội · Mở cửa 08:00–17:00 hằng ngày, kể cả lễ, Tết · Hotline: 0822 446 116 – 0825 112 668.</p>
+          <p class="lead">Số 1 phố Hỏa Lò, phường Cửa Nam, Hà Nội · Mở cửa 08:00–17:00 hằng ngày, kể cả lễ, Tết ·
+            Hotline: 0822 446 116 – 0825 112 668.</p>
         </div>
       </section>
       <section>
@@ -763,15 +1204,29 @@
           <h2>Giá vé tham quan ban ngày</h2>
           <div class="scroll">
             <table>
-              <tr><th>Vé tiêu chuẩn</th><td>50.000 đồng/người</td></tr>
-              <tr><th>Giảm 50% (25.000đ/người)</th><td>Học sinh, sinh viên có thẻ hợp lệ do cơ sở giáo dục tại VN cấp; công dân VN từ 60 tuổi trở lên; người khuyết tật nặng; diện chính sách xã hội.</td></tr>
-              <tr><th>Miễn phí (0đ)</th><td>Trẻ em dưới 16 tuổi; người có công với cách mạng; người khuyết tật đặc biệt nặng; thành viên hội cựu chiến binh, ban liên lạc kháng chiến / các nhà tù.</td></tr>
+              <tr>
+                <th>Vé tiêu chuẩn</th>
+                <td>50.000 đồng/người</td>
+              </tr>
+              <tr>
+                <th>Giảm 50% (25.000đ/người)</th>
+                <td>Học sinh, sinh viên có thẻ hợp lệ do cơ sở giáo dục tại VN cấp; công dân VN từ 60 tuổi trở lên;
+                  người khuyết tật nặng; diện chính sách xã hội.</td>
+              </tr>
+              <tr>
+                <th>Miễn phí (0đ)</th>
+                <td>Trẻ em dưới 16 tuổi; người có công với cách mạng; người khuyết tật đặc biệt nặng; thành viên hội cựu
+                  chiến binh, ban liên lạc kháng chiến / các nhà tù.</td>
+              </tr>
             </table>
           </div>
-          <p class="note">Vé ban ngày mua trực tiếp tại cổng chính; không mặc định bao gồm Audio Guide hoặc tour đêm.</p>
+          <p class="note">Vé ban ngày mua trực tiếp tại cổng chính; không mặc định bao gồm Audio Guide hoặc tour đêm.
+          </p>
 
           <h2>Di chuyển &amp; Quy định tham quan</h2>
-          <p class="lead"><a class="more" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nha+tu+Hoa+Lo+Hanoi">Xem vị trí trên Google Maps →</a></p>
+          <p class="lead"><a class="more" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&query=Nha+tu+Hoa+Lo+Hanoi">Xem vị trí trên Google Maps
+              →</a></p>
           <ul>
             <li>Trang phục lịch sự, hạn chế gây tiếng ồn, giữ gìn sự trang nghiêm.</li>
             <li>Không tự ý di chuyển hoặc tác động vào hiện vật; chỉ dâng hương tại khu vực tưởng niệm.</li>
@@ -779,10 +1234,23 @@
           </ul>
 
           <h2 style="margin-top:28px">Câu hỏi thường gặp (FAQ)</h2>
-          <details><summary>Có cần tạo tài khoản để đăng ký trên website mô phỏng không?</summary><p>Không. Bạn có thể chọn tour, chọn lịch và nhập thông tin liên hệ trực tiếp trên biểu mẫu mô phỏng.</p></details>
-          <details><summary>Sinh viên có được giảm giá vé ban ngày không?</summary><p>Có, giảm 50% (còn 25.000đ/người) khi xuất trình thẻ học sinh, sinh viên hợp lệ.</p></details>
-          <details><summary>Tour đêm có dùng chung vé ban ngày không?</summary><p>Không. Tour đêm là chương trình trải nghiệm riêng và cần kiểm tra lịch, mức phí và cách thức đăng ký riêng.</p></details>
-          <details><summary>Website này có nhận thanh toán hoặc đặt vé thật không?</summary><p>Không, đây là website demo phục vụ mục đích học tập</p></details>
+          <details>
+            <summary>Có cần tạo tài khoản để đăng ký trên website mô phỏng không?</summary>
+            <p>Không. Bạn có thể chọn tour, chọn lịch và nhập thông tin liên hệ trực tiếp trên biểu mẫu mô phỏng.</p>
+          </details>
+          <details>
+            <summary>Sinh viên có được giảm giá vé ban ngày không?</summary>
+            <p>Có, giảm 50% (còn 25.000đ/người) khi xuất trình thẻ học sinh, sinh viên hợp lệ.</p>
+          </details>
+          <details>
+            <summary>Tour đêm có dùng chung vé ban ngày không?</summary>
+            <p>Không. Tour đêm là chương trình trải nghiệm riêng và cần kiểm tra lịch, mức phí và cách thức đăng ký
+              riêng.</p>
+          </details>
+          <details>
+            <summary>Website này có nhận thanh toán hoặc đặt vé thật không?</summary>
+            <p>Không, đây chỉ là mô phỏng cho bài tập giả định môn quản trị nội dung số - USSH</p>
+          </details>
         </div>
       </section>
     </div>
@@ -801,22 +1269,27 @@
           <article class="news">
             <small>18/11/2026 · Tin trưng bày</small>
             <h3>Khai mạc trưng bày “Giữ trọn lòng son” tại Nhà tù Hỏa Lò</h3>
-            <p>Khai mạc sáng 18/11/2026 tại tầng 2, khu nhà B nhân dịp Ngày Di sản Văn hóa Việt Nam và Ngày Văn hóa Việt Nam, giới thiệu sáu câu chuyện tình yêu gắn với lý tưởng cách mạng cùng hoạt cảnh và không gian thư tín.</p>
+            <p>Khai mạc sáng 18/11/2026 tại tầng 2, khu nhà B nhân dịp Ngày Di sản Văn hóa Việt Nam và Ngày Văn hóa Việt
+              Nam, giới thiệu sáu câu chuyện tình yêu gắn với lý tưởng cách mạng cùng hoạt cảnh và không gian thư tín.
+            </p>
           </article>
           <article class="news">
             <small>12/08/2026 · Tin trưng bày</small>
             <h3>Tưởng nhớ khí tiết người chiến sĩ qua trưng bày “Tâm son, chí thép”</h3>
-            <p>Khai mạc 12/08/2026, kéo dài đến 30/12/2026 theo lịch công bố, giới thiệu các chiến sĩ Công an nhân dân từng bị giam giữ.</p>
+            <p>Khai mạc 12/08/2026, kéo dài đến 30/12/2026 theo lịch công bố, giới thiệu các chiến sĩ Công an nhân dân
+              từng bị giam giữ.</p>
           </article>
           <article class="news">
             <small>23/07/2026 · Tin hoạt động</small>
             <h3>Hội Liên hiệp Phụ nữ phường Hoàn Kiếm tổ chức sinh hoạt truyền thống tại Hỏa Lò</h3>
-            <p>Dâng hương tưởng niệm, trao quà gia đình chính sách, tham quan di tích và giao lưu với nhân chứng lịch sử Hoàng Gia Lượng.</p>
+            <p>Dâng hương tưởng niệm, trao quà gia đình chính sách, tham quan di tích và giao lưu với nhân chứng lịch sử
+              Hoàng Gia Lượng.</p>
           </article>
           <article class="news">
             <small>03/03/2025 (Rà soát 08/12/2026) · Thông báo dịch vụ</small>
             <h3>Thông tin về giá vé tham quan ban ngày tại Di tích Nhà tù Hỏa Lò</h3>
-            <p>Mở cửa 08:00–17:00 hằng ngày; vé tiêu chuẩn 50.000đ/người, giảm 50% còn 25.000đ/người theo đối tượng quy định, mua trực tiếp tại cổng chính.</p>
+            <p>Mở cửa 08:00–17:00 hằng ngày; vé tiêu chuẩn 50.000đ/người, giảm 50% còn 25.000đ/người theo đối tượng quy
+              định, mua trực tiếp tại cổng chính.</p>
           </article>
         </div>
       </section>
@@ -856,18 +1329,19 @@
         <div>
           <h3>Liên hệ tham chiếu</h3>
           <p>Số 1 phố Hỏa Lò, phường Cửa Nam, Hà Nội<br>
-          Hotline: 0822 446 116 – 0825 112 668<br>
-          Email: contact@hoalo.vn</p>
+            Hotline: 0822 446 116 – 0825 112 668<br>
+            Email: contact@hoalo.vn</p>
         </div>
         <div>
           <h3>Điều hướng &amp; chính sách mô phỏng</h3>
           <p><a href="#tham-quan">Tham quan – Trải nghiệm</a> · <a href="#huong-dan">Hướng dẫn &amp; FAQ</a><br>
-          Chính sách mô phỏng: Đổi lịch miễn phí 1 lần hoặc hoàn 100% nếu hủy trước ít nhất 24 giờ.<br>
-          <a href="https://hoalo.vn/" target="_blank" rel="noopener">Website chính thức: hoalo.vn</a></p>
+            Chính sách mô phỏng: Đổi lịch miễn phí 1 lần hoặc hoàn 100% nếu hủy trước ít nhất 24 giờ.<br>
+            <a href="https://hoalo.vn/" target="_blank" rel="noopener">Website chính thức: hoalo.vn</a>
+          </p>
         </div>
       </div>
       <p class="note">
-        Đây là website demo phục vụ mục đích học tập
+        Bài tập giả định môn quản trị nội dung số - USSH
       </p>
     </div>
   </footer>
@@ -1105,4 +1579,5 @@
     route();
   </script>
 </body>
+
 </html>
