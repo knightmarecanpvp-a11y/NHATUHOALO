@@ -450,8 +450,12 @@
     }
 
     .flow {
-      max-width: 660px;
+      max-width: 960px;
       margin: auto;
+    }
+
+    .flow.narrow {
+      max-width: 660px;
     }
 
     .flow label {
@@ -476,20 +480,235 @@
       margin-right: 8px;
     }
 
-    .pick {
-      display: block;
-      width: 100%;
-      text-align: left;
-      background: #fff;
-      border: 1px solid var(--sand);
-      padding: 16px 18px;
-      margin-bottom: 12px;
-      font: inherit;
-      cursor: pointer;
+    /* Thẻ chọn tour nổi bật ở Bước 01 */
+    .tour-picks {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 16px;
     }
 
-    .pick:hover {
+    .pick-card {
+      background: #fff;
+      border: 1px solid var(--sand);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      overflow: hidden;
+    }
+
+    .pick-card:hover {
       border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(41, 38, 34, 0.08);
+    }
+
+    .pick-thumb {
+      position: relative;
+      aspect-ratio: 16/9;
+      background: linear-gradient(150deg, #6b5a45, #292622);
+      color: var(--sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .pick-thumb img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pick-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
+      background: var(--ink);
+      color: var(--sand);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+    }
+
+    .pick-badge.hot {
+      background: var(--gold);
+      color: #fff;
+    }
+
+    .pick-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .pick-meta {
+      font-size: 13px;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .pick-body h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .pick-desc {
+      font-size: 14px;
+      margin-bottom: 12px;
+      opacity: 0.9;
+    }
+
+    .pick-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      border-top: 1px dashed var(--sand);
+      padding-top: 10px;
+    }
+
+    .pick-list li {
+      padding: 3px 0 3px 18px;
+      position: relative;
+    }
+
+    .pick-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 11px;
+    }
+
+    .pick-fit {
+      font-size: 12.5px;
+      background: var(--paper);
+      padding: 6px 10px;
+      margin-bottom: 14px;
+      margin-top: auto;
+    }
+
+    .pick-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid var(--sand);
+      padding-top: 12px;
+    }
+
+    .pick-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 19px;
+      font-weight: 700;
+    }
+
+    .pick-price small {
+      font: 400 12px 'Be Vietnam Pro', sans-serif;
+      opacity: 0.8;
+    }
+
+    /* Bố cục 2 cột Bước 02: Lộ trình mô phỏng + Form chọn lịch */
+    .step2-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .itinerary-box {
+      background: #fff;
+      border: 1px solid var(--sand);
+      padding: 22px;
+    }
+
+    .itinerary-box img {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .timeline {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0;
+      border-left: 2px solid var(--gold);
+      margin-left: 8px;
+    }
+
+    .timeline li {
+      padding: 0 0 14px 18px;
+      position: relative;
+      font-size: 14px;
+    }
+
+    .timeline li:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      position: absolute;
+      left: -6px;
+      top: 6px;
+    }
+
+    .timeline strong {
+      display: block;
+      font-size: 14.5px;
+    }
+
+    .perk-tag {
+      background: var(--alt);
+      padding: 10px 12px;
+      font-size: 13px;
+      margin-top: 14px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .booking-panel {
+      background: #fff;
+      border: 1px solid var(--sand);
+      padding: 22px;
+    }
+
+    .summary-card {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      background: #fff;
+      border: 1px solid var(--sand);
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .summary-card img {
+      width: 96px;
+      height: 68px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 780px) {
+
+      .tour-picks,
+      .step2-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .err {
@@ -891,7 +1110,7 @@
           </div>
           <h2>Giá trị lịch sử, văn hóa, giáo dục &amp; Ban Quản lý</h2>
           <p class="lead">Ban Quản lý Di tích Nhà tù Hỏa Lò thực hiện công tác bảo tồn, nghiên cứu, trưng bày và giáo
-            dục lịch sử. Website này là bản mô phỏng học phần Quản trị nội dung số, không phải website đặt tour chính
+            dục lịch sử. Website này là bản mô phỏng cho bài tập môn Quản trị nội dung số, không phải website đặt tour chính
             thức của di tích.</p>
           <div class="btns">
             <a class="btn" href="#tham-quan">Khám phá các chương trình tham quan</a>
@@ -1299,7 +1518,7 @@
     <div class="page" id="p-dang-ky" hidden>
       <section class="dark">
         <div class="wrap">
-          <p class="kicker">Đăng ký trực tuyến · Mô phỏng học phần</p>
+          <p class="kicker">Đăng ký trực tuyến</p>
           <h1>Quy trình đăng ký tour trong 4 bước</h1>
           <p class="lead">Không cần tạo tài khoản, không thu tiền thật, không lưu hay gửi dữ liệu cá nhân thật.</p>
         </div>
@@ -1359,28 +1578,111 @@
       });
     });
 
-    // Dữ liệu mô phỏng cho luồng đăng ký 4 bước
+    // Dữ liệu mô phỏng cho luồng đăng ký 4 bước (kèm nội dung kích cầu & lộ trình)
     const TOURS = {
       day: {
         name: "Tham quan Di tích Nhà tù Hỏa Lò (Ban ngày)",
+        badge: "Tự do khám phá",
+        hot: false,
+        img: "images/ban-ngay.jpg",
+        priceText: "50.000đ",
+        duration: "60–90 phút gợi ý",
         timeLabel: "Giờ dự kiến đến",
         times: ["08:00", "09:30", "11:00", "14:00", "15:30"],
         days: [0, 1, 2, 3, 4, 5, 6],
-        types: [["Vé tiêu chuẩn", 50000], ["Vé ưu đãi 50%", 25000], ["Diện miễn phí", 0]]
+        desc: "Khám phá không gian kiến trúc Maison Centrale, hệ thống 5 chủ đề trưng bày thường xuyên và các hiện vật gốc theo nhịp độ của riêng bạn.",
+        highlights: [
+          "Tự do tham quan toàn bộ khu trưng bày & phòng giam mở cửa",
+          "Tùy chọn thuê Audio Guide nghe 35 câu chuyện lịch sử",
+          "Áp dụng ưu đãi 50% cho HSSV và miễn phí theo diện quy định"
+        ],
+        fit: "Phù hợp: Khách đi lần đầu, gia đình, học sinh – sinh viên",
+        itinerary: [
+          ["Chặng 01 · Cổng chính & Sa bàn", "Tìm hiểu lịch sử xây dựng nhà tù năm 1896 trên đất làng Phụ Khánh."],
+          ["Chặng 02 · Khu giam giữ & Ngục tối", "Tận mắt chứng kiến điều kiện giam cầm khắc nghiệt thời thuộc địa."],
+          ["Chặng 03 · Trường học cách mạng", "Câu chuyện ý chí học tập, rèn luyện và vượt ngục của tù chính trị."],
+          ["Chặng 04 · Đài tưởng niệm", "Dâng hương tri ân và tham quan không gian trưng bày chuyên đề."]
+        ],
+        perk: "Gợi ý: Có thể thuê thêm tai nghe thuyết minh tự động (Audio Guide) ngay tại quầy cổng chính.",
+        types: [["Vé tiêu chuẩn", 50000], ["Vé ưu đãi 50% (HSSV/Người cao tuổi)", 25000], ["Diện miễn phí", 0]]
+      },
+      night1: {
+        name: "Đêm thiêng liêng 1 – Sáng ngời tinh thần Việt",
+        badge: "Chương trình mở màn",
+        hot: true,
+        img: "images/tour-dem-1.jpg",
+        priceText: "399.000đ",
+        duration: "~90–120 phút",
+        timeLabel: "Suất tối cuối tuần",
+        times: ["19:00 – 21:00"],
+        days: [5, 6, 0],
+        desc: "Hành trình ngược dòng thời gian đầy xúc động, tái hiện cuộc sống lao tù khắc nghiệt và tinh thần bất khuất của các chiến sĩ cách mạng.",
+        highlights: [
+          "Kết hợp thuyết minh truyền cảm, âm thanh, ánh sáng & hoạt cảnh",
+          "Trải nghiệm không gian phòng giam, xà lim về đêm chân thực",
+          "Lễ tri ân trang nghiêm & thưởng thức quà lưu niệm từ cây bàng"
+        ],
+        fit: "Phù hợp: Khán giả yêu lịch sử, muốn tìm hiểu tổng quan chiều sâu Hỏa Lò",
+        itinerary: [
+          ["Chặng 01 · Nhập vai vào không gian đêm", "Bước qua cánh cổng sắt trong ánh sáng mờ ảo và âm thanh tái hiện."],
+          ["Chặng 02 · Hoạt cảnh chốn lao tù", "Chứng kiến những câu chuyện đấu tranh kiên cường của tù chính trị."],
+          ["Chặng 03 · Ngục tối & Khát vọng tự do", "Cảm nhận sự ngột ngạt nơi xà lim và tinh thần đồng chí keo sơn."],
+          ["Chặng 04 · Tri ân & Thưởng thức trà bàng", "Dâng hương tại Đài tưởng niệm và thưởng thức đặc sản từ cây bàng."]
+        ],
+        perk: "Quyền lợi mô phỏng: Đã bao gồm tai nghe dẫn tour, nước uống và thức quà làm từ lá/quả bàng Hỏa Lò.",
+        types: [["Vé trải nghiệm Đêm 1 (tham khảo)", 399000]]
       },
       night2: {
-        name: "Đêm thiêng liêng 2 – Sống như những đóa hoa (mô phỏng)",
-        timeLabel: "Suất tham khảo",
+        name: "Đêm thiêng liêng 2 – Sống như những đóa hoa",
+        badge: "Được yêu thích nhất",
+        hot: true,
+        img: "images/tour-dem-2.jpg",
+        priceText: "399.000đ",
+        duration: "~120 phút",
+        timeLabel: "Suất tối cuối tuần",
         times: ["19:00 – 21:00"],
         days: [5, 6, 0],
-        types: [["Vé tour đêm (tham khảo)", 399000]]
+        desc: "Lời tri ân sâu lắng tôn vinh vẻ đẹp, tình yêu và nghị lực phi thường của những người bà, người mẹ, nữ chiến sĩ cách mạng tại Hỏa Lò.",
+        highlights: [
+          "Hoạt cảnh sân khấu hóa lấy nước mắt người xem ngay tại phòng giam",
+          "Tái hiện câu chuyện về đồng chí Nguyễn Thị Quang Thái, Hoàng Thị Ái...",
+          "Trải nghiệm giác quan đa chiều kết hợp hương trầm và ánh sáng"
+        ],
+        fit: "Phù hợp: Nhóm bạn, gia đình, người yêu nghệ thuật kể chuyện giàu cảm xúc",
+        itinerary: [
+          ["Chặng 01 · Dấu chân những người phụ nữ", "Khởi đầu hành trình tại khu trại giam nữ tù nhân chính trị."],
+          ["Chặng 02 · Hoạt cảnh tình mẫu tử & lý tưởng", "Tái hiện khoảnh khắc chia ly xúc động của các nữ chiến sĩ."],
+          ["Chặng 03 · Vượt lên xiềng xích", "Câu chuyện biến nhà tù thành trường học cách mạng của nữ tù nhân."],
+          ["Chặng 04 · Phút lắng đọng tri ân", "Dâng hương tưởng niệm và thưởng thức trà, bánh bàng cuối hành trình."]
+        ],
+        perk: "Quyền lợi mô phỏng: Đã bao gồm thiết bị nghe thuyết minh trong suốt 120 phút và quà lưu niệm di tích.",
+        types: [["Vé trải nghiệm Đêm 2 (tham khảo)", 399000]]
       },
       night3: {
-        name: "Đêm thiêng liêng 3 – Lửa thanh xuân (mô phỏng)",
-        timeLabel: "Suất tham khảo",
+        name: "Đêm thiêng liêng 3 – Lửa thanh xuân",
+        badge: "Dàn dựng công phu",
+        hot: true,
+        img: "images/tour-dem-3.jpg",
+        priceText: "499.000đ",
+        duration: "120 phút",
+        timeLabel: "Suất tối cuối tuần",
         times: ["19:00 – 21:00"],
         days: [5, 6, 0],
-        types: [["Vé tour đêm (tham khảo)", 499000]]
+        desc: "Khắc họa tuổi trẻ rực rỡ, dám dấn thân và hy sinh trọn đời cho Tổ quốc của các chiến sĩ cách mạng trẻ tuổi qua 10 điểm nhấn trải nghiệm.",
+        highlights: [
+          "Trải nghiệm nhập vai tù chính trị & thử thách chui cống ngầm vượt ngục",
+          "Hoạt cảnh về anh hùng Nguyễn Hoàng Tôn, Nguyễn Đức Cảnh, Trường Chinh",
+          "Hành trình 10 chặng tương tác đa giác quan ấn tượng nhất"
+        ],
+        fit: "Phù hợp: Giới trẻ, sinh viên, người thích trải nghiệm nhập vai tương tác mạnh",
+        itinerary: [
+          ["Chặng 01 · Khí phách tuổi đôi mươi", "Hoạt cảnh tái hiện tinh thần hiên ngang trước cổng chính Hỏa Lò."],
+          ["Chặng 02 · Cuộc đấu tranh tuyệt thực", "Sống lại không khí sục sôi đòi quyền lợi của các chiến sĩ trẻ."],
+          ["Chặng 03 · Nhập vai chui cống ngầm vượt ngục", "Trực tiếp trải nghiệm sự gian nan trong cuộc vượt ngục năm 1945."],
+          ["Chặng 04 · Thắp lửa thanh xuân", "Lễ tri ân tại Đài tưởng niệm và thưởng thức mứt bàng, trà bàng."]
+        ],
+        perk: "Quyền lợi mô phỏng: Trải nghiệm đầy đủ 10 điểm nhấn tương tác, tai nghe và bộ quà tặng đặc sản cây bàng.",
+        types: [["Vé trải nghiệm Đêm 3 (tham khảo)", 499000]]
       }
     };
 
@@ -1398,26 +1700,52 @@
     const ticketCount = () => S.q.reduce((a, b) => a + b, 0);
 
     const summaryTable = () => `
+      <div class="summary-card">
+        <img src="${TOURS[S.t].img}" alt="${TOURS[S.t].name}" onerror="this.style.display='none'">
+        <div>
+          <strong>${TOURS[S.t].name}</strong><br>
+          <small>${S.date.split("-").reverse().join("/")} · ${S.time} · ${ticketCount()} vé</small>
+        </div>
+      </div>
       <table>
         <tr><th>Chương trình</th><td>${TOURS[S.t].name}</td></tr>
         <tr><th>Ngày, giờ</th><td>${S.date.split("-").reverse().join("/")} · ${S.time}</td></tr>
         <tr><th>Số lượng vé</th><td>${ticketCount()} vé</td></tr>
-        <tr><th>Tổng chi phí (mô phỏng)</th><td>${money(total())}</td></tr>
+        <tr><th>Tổng chi phí (mô phỏng)</th><td><strong>${money(total())}</strong></td></tr>
       </table>`;
 
     function step(n) {
       flow.oninput = null;
+      flow.classList.toggle("narrow", n >= 3);
       document.querySelectorAll("#bar li").forEach((li, i) => li.classList.toggle("on", i < n));
 
       if (n === 1) {
         flow.innerHTML = `
-          <p class="note">Bước 01/04: Chọn chương trình tham quan hoặc trải nghiệm (mô phỏng).</p>
-          ${Object.entries(TOURS).map(([k, t]) => `
-            <button class="pick" data-k="${k}">
-              <strong>${t.name}</strong><br>
-              <small>Từ ${money(t.types[0][1])}/người · ${t.timeLabel}: ${t.times.join(", ")}</small>
-            </button>
-          `).join("")}
+          <p class="note">Bước 01/04: Khám phá nội dung từng hành trình và chọn chương trình bạn muốn trải nghiệm (mô phỏng).</p>
+          <div class="tour-picks">
+            ${Object.entries(TOURS).map(([k, t]) => `
+              <article class="pick-card">
+                <div class="pick-thumb">
+                  <img src="${t.img}" alt="${t.name}" onerror="this.remove()">
+                  <span class="pick-badge ${t.hot ? "hot" : ""}">${t.badge}</span>
+                  <span>${t.name}</span>
+                </div>
+                <div class="pick-body">
+                  <div class="pick-meta">${t.duration} · ${t.timeLabel}: ${t.times.join(", ")}</div>
+                  <h3>${t.name}</h3>
+                  <p class="pick-desc">${t.desc}</p>
+                  <ul class="pick-list">
+                    ${t.highlights.map(h => `<li>${h}</li>`).join("")}
+                  </ul>
+                  <div class="pick-fit">${t.fit}</div>
+                  <div class="pick-foot">
+                    <div class="pick-price">${t.priceText} <small>/người</small></div>
+                    <button class="btn sm pick" data-k="${k}">Chọn hành trình →</button>
+                  </div>
+                </div>
+              </article>
+            `).join("")}
+          </div>
         `;
         flow.querySelectorAll(".pick").forEach(b => {
           b.onclick = () => {
@@ -1437,21 +1765,37 @@
       if (n === 2) {
         const t = TOURS[S.t];
         flow.innerHTML = `
-          <h3>${t.name}</h3>
-          <label for="d">Ngày tham quan</label>
-          <input type="date" id="d" min="${today()}" value="${S.date}">
-          ${S.t !== "day" ? '<p class="note">Lịch minh họa áp dụng Thứ Sáu, Thứ Bảy, Chủ Nhật.</p>' : ""}
-          <label for="h">${t.timeLabel}</label>
-          <select id="h">${t.times.map(x => `<option ${x === S.time ? "selected" : ""}>${x}</option>`).join("")}</select>
-          ${t.types.map((x, i) => `
-            <label for="q${i}">${x[0]} (${money(x[1])})</label>
-            <input type="number" id="q${i}" min="0" max="30" value="${S.q[i]}">
-          `).join("")}
-          <p class="total" id="sum"></p>
-          <p class="err" id="err" role="alert"></p>
-          <div class="btns">
-            <button class="btn ghost" id="back">Thay đổi tour</button>
-            <button class="btn" id="next">Tiếp tục</button>
+          <div class="step2-grid">
+            <aside class="itinerary-box">
+              <p class="kicker">Hành trình mô phỏng bạn sẽ đi</p>
+              <h3>${t.name}</h3>
+              <img src="${t.img}" alt="${t.name}" onerror="this.style.display='none'">
+              <p style="font-size:14px">${t.desc}</p>
+              <ul class="timeline">
+                ${t.itinerary.map(ch => `<li><strong>${ch[0]}</strong><span>${ch[1]}</span></li>`).join("")}
+              </ul>
+              <div class="perk-tag">${t.perk}</div>
+            </aside>
+
+            <div class="booking-panel">
+              <p class="kicker">Bước 02/04 · Đặt lịch &amp; số lượng</p>
+              <h3>Chọn ngày và suất tham quan</h3>
+              <label for="d">Ngày tham quan</label>
+              <input type="date" id="d" min="${today()}" value="${S.date}">
+              ${S.t !== "day" ? '<p class="note">Suất tối mở vào Thứ Sáu, Thứ Bảy và Chủ Nhật hằng tuần.</p>' : ""}
+              <label for="h">${t.timeLabel}</label>
+              <select id="h">${t.times.map(x => `<option ${x === S.time ? "selected" : ""}>${x}</option>`).join("")}</select>
+              ${t.types.map((x, i) => `
+                <label for="q${i}">${x[0]} (${money(x[1])})</label>
+                <input type="number" id="q${i}" min="0" max="30" value="${S.q[i]}">
+              `).join("")}
+              <p class="total" id="sum"></p>
+              <p class="err" id="err" role="alert"></p>
+              <div class="btns">
+                <button class="btn ghost" id="back">← Đổi tour khác</button>
+                <button class="btn" id="next">Tiếp tục →</button>
+              </div>
+            </div>
           </div>
         `;
         const read = () => {
@@ -1564,6 +1908,7 @@
         $("again").onclick = () => step(1);
       }
     }
+
 
     function route() {
       let id = location.hash.slice(1) || "home";
